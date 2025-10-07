@@ -1,0 +1,349 @@
+/* Responsive styles */
+/* Desktop styles - default behavior */
+@media (min-width: 769px) {
+    .hamburger-menu {
+      display: none;
+    }
+    
+    .mobile-nav {
+      display: none !important;
+    }
+    
+    .desktop-nav {
+      display: flex !important;
+    }
+    
+    .frame-wrapper {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 999;
+      background-color: #ffffff;
+    }
+    
+    .desktop {
+      margin-top: 0;
+    }
+  }
+  
+  /* Hamburger menu styles */
+  .hamburger-menu {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    cursor: pointer;
+  }
+  
+  .hamburger-line {
+    width: 100%;
+    height: 2px;
+    background-color: #fa1239;
+    transition: all 0.3s ease;
+  }
+  
+  /* Mobile navigation styles */
+  .mobile-nav {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.98);
+    z-index: 1000;
+    flex-direction: column;
+    padding: 20px;
+    transform: translateY(-100%);
+    transition: transform 0.3s ease;
+  }
+  
+  .mobile-nav.active {
+    transform: translateY(0);
+    display: flex;
+  }
+  
+  .mobile-nav-close {
+    align-self: flex-end;
+    font-size: 36px;
+    font-weight: 300;
+    color: #fa1239;
+    cursor: pointer;
+    margin-bottom: 30px;
+  }
+  
+  .mobile-nav-items {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .mobile-nav-item {
+    font-family: "Figtree", Helvetica;
+    font-weight: 500;
+    font-size: 22px;
+    color: #282828;
+    padding: 10px;
+    cursor: pointer;
+    text-align: center;
+  }
+  
+  .mobile-nav-item.highlight {
+    color: #fa1239;
+    font-weight: 600;
+  }
+  
+  /* Media queries for responsive design */
+  @media (max-width: 1440px) {
+    .desktop .frame-wrapper {
+      width: 100%;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    /* Make navbar fixed at top */
+    .frame-wrapper {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 999;
+      background-color: #ffffff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+    
+    .frame-8 {
+      padding: 0px 20px;
+      height: 80px;
+    }
+    
+    .group-3 {
+      width: 180px;
+      height: auto;
+    }
+    
+    .desktop-nav {
+      display: none !important;
+    }
+    
+    .hamburger-menu {
+      display: flex;
+    }
+    
+    /* Add top margin to main content to account for fixed navbar */
+    .hero-section {
+      margin-top: 80px;
+    }
+    
+    .desktop .hero-section {
+      height: auto;
+    }
+    
+    .desktop .div {
+      height: auto;
+      padding-bottom: 50px;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    /* Reorder content for mobile: text above image */
+    .desktop .frame-3 {
+      position: relative;
+      top: auto;
+      left: auto;
+      width: 90%;
+      max-width: 375px;
+      margin: 30px auto 0;
+      padding: 0 20px;
+      order: 1; /* Show text first */
+      z-index: 2;
+    }
+    
+    .desktop .group {
+      position: relative;
+      top: auto;
+      left: auto;
+      width: 100%;
+      height: auto;
+      margin-top: 20px;
+      order: 2; /* Show image second */
+    }
+    
+    .desktop .frame-5 {
+      position: relative;
+      top: auto;
+      left: auto;
+      margin: 20px auto;
+      order: 3;
+    }
+    
+    .desktop .group-2 {
+      position: relative;
+      top: auto;
+      left: auto;
+      width: 100%;
+      height: auto;
+      display: flex;
+      justify-content: center;
+    }
+    
+    .desktop .portrait-happy-young {
+      position: relative;
+      top: auto;
+      left: auto;
+      width: 90%;
+      max-width: 350px;
+      height: auto;
+    }
+    
+    .desktop .ellipse,
+    .desktop .ellipse-2 {
+      display: none;
+    }
+    
+    .desktop .frame {
+      position: relative;
+      top: auto;
+      left: auto;
+      width: 90%;
+      max-width: 250px;
+      margin: 20px auto;
+    }
+    
+    .desktop .your-resume-deserves {
+      font-size: 40px;
+      line-height: 45px;
+      text-align: center;
+    }
+    
+    .desktop .span,
+    .desktop .text-wrapper-2,
+    .desktop .text-wrapper-3 {
+      line-height: 45px;
+    }
+    
+    .desktop .if-your-resume-isn-t {
+      width: 100%;
+      text-align: center;
+    }
+    
+    .desktop .frame-4 {
+      flex-direction: column;
+      width: 100%;
+      align-items: center;
+      gap: 15px;
+    }
+    
+    .desktop .buttons,
+    .desktop .contact-wrapper {
+      width: 100%;
+      max-width: 250px;
+    }
+    
+    /* Bottom cards section */
+    .desktop .frame-10 {
+      height: auto;
+      padding-bottom: 40px;
+      margin-top: 60px;
+    }
+    
+    .desktop .frame-11 {
+      width: 90%;
+      left: 5%;
+      margin: 0 auto;
+      position: relative;
+      top: 20px;
+    }
+    
+    .desktop .frame-12 {
+      width: 100%;
+    }
+    
+    .desktop .you-re-not-just {
+      font-size: 30px;
+      line-height: 40px;
+    }
+    
+    .desktop .frame-14 {
+      flex-direction: column;
+      display: flex !important;
+    }
+    
+    .desktop .frame-15 {
+      width: 100%;
+      margin-bottom: 20px;
+      height: auto;
+      min-height: 350px;
+      display: flex !important;
+      flex-direction: column;
+      opacity: 1 !important;
+      visibility: visible !important;
+    }
+    
+    .desktop .CMS {
+      width: 100%;
+      height: auto;
+      max-width: 200px;
+      margin: 0 auto;
+    }
+    
+    .desktop .group-4 {
+      position: absolute;
+      top: -20px;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+    
+    .desktop .what-you-get-wrapper {
+      margin-top: 20px;
+    }
+  }
+  
+  @media (max-width: 375px) {
+    .desktop .your-resume-deserves {
+      font-size: 32px;
+      line-height: 36px;
+    }
+    
+    .desktop .span,
+    .desktop .text-wrapper-2,
+    .desktop .text-wrapper-3 {
+      line-height: 36px;
+    }
+    
+    .desktop .if-your-resume-isn-t {
+      font-size: 14px;
+      line-height: 24px;
+    }
+    
+    .desktop .what-you-get {
+      font-size: 16px;
+    }
+    
+    .desktop .you-re-not-just {
+      font-size: 26px;
+      line-height: 32px;
+    }
+    
+    .desktop .p {
+      font-size: 18px;
+      line-height: 24px;
+    }
+    
+    .desktop .text-wrapper-9 {
+      font-size: 14px;
+      line-height: 22px;
+    }
+    
+    /* Ensure cards are visible on smallest screens */
+    .desktop .frame-14 {
+      display: flex !important;
+    }
+    
+    .desktop .frame-15 {
+      display: flex !important;
+    }
+  }
